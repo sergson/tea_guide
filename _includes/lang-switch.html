@@ -1,0 +1,10 @@
+<div class="lang-switch" style="margin: 0 0 1rem;">
+  <button onclick="setLang('ru')">RU</button>
+  <button onclick="setLang('en')">EN</button>
+</div>
+<script>
+  window.setLang = function (l) {
+    document.documentElement.setAttribute('data-lang', l);
+    localStorage.setItem('lang', l);
+  };
+</script>

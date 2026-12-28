@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% include lang-head.html %}
+{% include lang-switch.html %}
+
+<article>
+  <h1>
+    <span class="lang-ru">{{ page.title_ru }}</span>
+    <span class="lang-en">{{ page.title_en }}</span>
+  </h1>
+
+  {% if page.image %}
+    <img src="{{ page.image | relative_url }}"
+         alt="{{ page.title_ru }} / {{ page.title_en }}"
+         style="max-width: 320px; border-radius: 8px;">
+  {% endif %}
+
+  <p>
+    <strong class="lang-ru">Происхождение:</strong>
+    <strong class="lang-en">Origin:</strong>
+    <span class="lang-ru">{{ page.origin_ru }}</span>
+    <span class="lang-en">{{ page.origin_en }}</span>
+  </p>
+
+  <p>
+    <strong class="lang-ru">Сорт:</strong>
+    <strong class="lang-en">Variety:</strong>
+    <span class="lang-ru">{{ page.variety_ru }}</span>
+    <span class="lang-en">{{ page.variety_en }}</span>
+  </p>
+
+  <p>
+    <strong class="lang-ru">Теги:</strong>
+    <strong class="lang-en">Tags:</strong>
+    {% for slug in page.tags %}
+      <a href="{{ '/tags/' | relative_url }}#{{ slug }}">
+        <span class="lang-ru">{{ site.data.tags[slug].ru | default: slug }}</span>
+        <span class="lang-en">{{ site.data.tags[slug].en | default: slug }}</span>
+      </a>{% unless forloop.last %}, {% endunless %}
+    {% endfor %}
+  </p>
+
+  {{ content }}
+</article>
