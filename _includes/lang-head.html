@@ -1,0 +1,10 @@
+<style>
+  html[data-lang="en"] .lang-ru { display: none; }
+  html:not([data-lang="en"]) .lang-en { display: none; }
+</style>
+<script>
+  (function () {
+    var saved = localStorage.getItem('lang') || 'ru';
+    document.documentElement.setAttribute('data-lang', saved);
+  })();
+</script>

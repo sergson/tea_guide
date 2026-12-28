@@ -1,0 +1,4 @@
+title: Справочник чаёв / Tea Guide
+theme: minima
+permalink: /tea/:slug/
+baseurl: "/tea_guide"
