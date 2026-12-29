@@ -16,6 +16,15 @@ layout: default
          style="max-width: 320px; border-radius: 8px;">
   {% endif %}
 
+  {% if page.name_translation_ru or page.name_translation_en %}
+  <p>
+    <strong class="lang-ru">Перевод названия:</strong>
+    <strong class="lang-en">Name translation:</strong>
+    <span class="lang-ru">{{ page.name_translation_ru }}</span>
+    <span class="lang-en">{{ page.name_translation_en }}</span>
+  </p>
+  {% endif %}
+
   <p>
     <strong class="lang-ru">Происхождение:</strong>
     <strong class="lang-en">Origin:</strong>
@@ -24,11 +33,51 @@ layout: default
   </p>
 
   <p>
-    <strong class="lang-ru">Сорт:</strong>
-    <strong class="lang-en">Variety:</strong>
+    <strong class="lang-ru">Сорт (культивар):</strong>
+    <strong class="lang-en">Cultivar:</strong>
     <span class="lang-ru">{{ page.variety_ru }}</span>
     <span class="lang-en">{{ page.variety_en }}</span>
   </p>
+
+  {% if page.type_ru or page.type_en %}
+  <p>
+    <strong class="lang-ru">Тип чая:</strong>
+    <strong class="lang-en">Tea type:</strong>
+    <span class="lang-ru">{{ page.type_ru }}</span>
+    <span class="lang-en">{{ page.type_en }}</span>
+  </p>
+  {% endif %}
+
+  {% if page.terroir_ru or page.terroir_en %}
+  <p>
+    <strong class="lang-ru">Терруар:</strong>
+    <strong class="lang-en">Terroir:</strong>
+    <span class="lang-ru">{{ page.terroir_ru }}</span>
+    <span class="lang-en">{{ page.terroir_en }}</span>
+  </p>
+  {% endif %}
+
+  {% if page.rating %}
+  {% assign full = page.rating | floor %}
+  {% assign frac = page.rating | minus: full %}
+  {% assign next = full | plus: 1 %}
+  <p>
+    <strong class="lang-ru">Оценка:</strong>
+    <strong class="lang-en">Rating:</strong>
+    <span class="rating">
+      {% for i in (1..5) %}
+        {% if i <= full %}★{% elsif i == next and frac >= 0.5 %}⯨{% else %}☆{% endif %}
+      {% endfor %}
+    </span>
+    <span>({{ page.rating }}/5)</span>
+  </p>
+  {% if page.rating_note_ru or page.rating_note_en %}
+  <p>
+    <span class="lang-ru">{{ page.rating_note_ru }}</span>
+    <span class="lang-en">{{ page.rating_note_en }}</span>
+  </p>
+  {% endif %}
+  {% endif %}
 
   <p>
     <strong class="lang-ru">Теги:</strong>

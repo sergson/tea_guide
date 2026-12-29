@@ -18,8 +18,8 @@ title: "Чай / Tea"
       <span class="lang-ru">{{ post.title_ru }}</span>
       <span class="lang-en">{{ post.title_en }}</span>
     </a>
-    <span class="lang-ru"> — <em>{{ post.origin_ru }}</em></span>
-    <span class="lang-en"> — <em>{{ post.origin_en }}</em></span>
+    <span class="lang-ru"> — <em>{{ post.origin_ru }}</em>{% if post.type_ru %}, {{ post.type_ru }}{% endif %}{% if post.rating %}, {{ post.rating }}/5{% endif %}</span>
+    <span class="lang-en"> — <em>{{ post.origin_en }}</em>{% if post.type_en %}, {{ post.type_en }}{% endif %}{% if post.rating %}, {{ post.rating }}/5{% endif %}</span>
   </li>
 {% endfor %}
 </ul>
