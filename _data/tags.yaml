@@ -73,3 +73,51 @@ fruit:
 honey:
   ru: медовый
   en: honey
+green:
+  ru: зелёный чай
+  en: green tea
+high-grade:
+  ru: высший сорт
+  en: high-grade
+anji:
+  ru: Аньцзи
+  en: Anji
+fuliang:
+  ru: Фулян
+  en: Fuliang
+zhejiang:
+  ru: Чжэцзян
+  en: Zhejiang
+jiangxi:
+  ru: Цзянси
+  en: Jiangxi
+bai-cha:
+  ru: Байча (белый чай как сырьё)
+  en: Bai Cha (white tea leaf material)
+jibai:
+  ru: Цзибай (бренд)
+  en: Jibai (brand)
+lushui-qingshan:
+  ru: Люйшуй Циншань
+  en: Lüshui Qingshan
+fresh:
+  ru: свежий
+  en: fresh
+shui-xian:
+  ru: Шуй Сянь (Нарцисс)
+  en: Shui Xian (Narcissus)
+gao-cong:
+  ru: Гао Цун (высокие кусты)
+  en: Gao Cong (high bushes)
+high-bush:
+  ru: высокие кусты
+  en: high bush
+narcissus:
+  ru: Нарцисс
+  en: Narcissus
+orchid:
+  ru: орхидея
+  en: orchid
+woody:
+  ru: древесный
+  en: woody
