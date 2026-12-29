@@ -15,7 +15,7 @@ type_ru: "Красный чай (хунча), дикий древовидный"
 type_en: "Red tea (hongcha), wild-tree"
 variety_ru: "Дикий чайный куст (Camellia sinensis var. assamica), в том числе дикая фиолетоволистная форма"
 variety_en: "Wild tea tree (Camellia sinensis var. assamica), including wild purple-leaf form"
-rating: 4.5
+rating: 5
 rating_note_ru: "Яркий фруктово-медовый профиль с плотным телом и долгим сладким послевкусием; не горчит при аккуратном заваривании."
 rating_note_en: "Vibrant fruity-honey profile with a dense body and long sweet finish; does not turn bitter with careful brewing."
 image: /assets/images/yeshenghongcha.jpg
