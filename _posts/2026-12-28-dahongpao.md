@@ -21,7 +21,7 @@ rating_note_en: "One of the benchmark rock oolongs: dense, mineral, with a smoky
 image: /assets/images/dahongpao.jpg
 ---
 
-## Название / Name
+<h2><span class="lang-ru">Название</span><span class="lang-en">Name</span></h2>
 
 Да Хун Пао переводится как «Большой красный халат». Название связано с легендой о чайных кустах, которые якобы укрыли красным халатом в знак благодарности за чудесное исцеление. Важно: слово «красный» здесь не означает красный чай по классификации — Да Хун Пао является улуном.
 {: .lang-ru }
@@ -29,7 +29,7 @@ image: /assets/images/dahongpao.jpg
 Da Hong Pao translates as “Big Red Robe.” The name is linked to a legend about tea bushes said to have been covered with a red robe in gratitude for a healing. Note: “red” in the name does not mean red/black tea by classification — Da Hong Pao is an oolong.
 {: .lang-en }
 
-## История / History
+<h2><span class="lang-ru">История</span><span class="lang-en">History</span></h2>
 
 По легенде, бедный учёный по дороге на экзамены заболел, и монах вылечил его чаем с утёсов Уишань. Вернувшись позже в благодарность, учёный накрыл чайные кусты красным халатом; с тех пор чай получил имя «Большой красный халат» и стал известен как императорский дар. Исторически Да Хун Пао связан с чайными садами Уишаня и традицией скальных улунов; в имперский период местный чай был данью. Знаменитые материнские кусты растут на скалах Цзюлункэ; они охраняются и не используются для массового сбора. Современный Да Хун Пао часто делают как купаж из Ци Дань и других уишаньских сортов, поэтому «чистый» Ци Дань — одна из ключевых форм этого чая.
 {: .lang-ru }
@@ -37,7 +37,7 @@ Da Hong Pao translates as “Big Red Robe.” The name is linked to a legend abo
 Legend tells of a poor scholar who fell ill on his way to the exams and was cured by a monk with tea from the Wuyi cliffs. Later, in gratitude, he covered the tea bushes with a red robe; the tea became known as “Big Red Robe” and was associated with imperial tribute. Historically, Da Hong Pao is tied to the Wuyishan tea gardens and the rock oolong tradition; during the imperial period, local tea was sent as tribute. The famous mother trees grow on the Jiulongke cliffs; they are protected and are not used for commercial picking. Modern Da Hong Pao is often a blend of Qi Dan and other Wuyi cultivars, so “pure” Qi Dan is one important expression of this tea.
 {: .lang-en }
 
-## Терруар / Terroir
+<h2><span class="lang-ru">Терруар</span><span class="lang-en">Terroir</span></h2>
 
 Уишань, Фуцзянь, Китай. Скальные чайные сады среди утёсов и ущелий: минеральная почва, туманы, рассеянный свет и заметные суточные перепады температур формируют характерный «скальный» профиль яньча — минеральность, плотность и дымно-пряное послевкусие.
 {: .lang-ru }
@@ -45,7 +45,7 @@ Legend tells of a poor scholar who fell ill on his way to the exams and was cure
 Wuyishan, Fujian, China. Cliff tea gardens among rocks and gorges: mineral soil, mist, diffused light and marked day-night temperature swings create the typical yancha “rock” profile — minerality, density and a smoky-spicy finish.
 {: .lang-en }
 
-## Тип / Type
+<h2><span class="lang-ru">Тип</span><span class="lang-en">Type</span></h2>
 
 Улун, точнее скальный улун — яньча. Это полуферментированный чай, а не белый, зелёный или красный/чёрный. В названии «красный» — часть имени, а не указание на тип чая.
 {: .lang-ru }
@@ -53,7 +53,7 @@ Wuyishan, Fujian, China. Cliff tea gardens among rocks and gorges: mineral soil,
 Oolong, more precisely a rock oolong — yancha. It is a semi-oxidized tea, not white, green or red/black tea. The “red” in the name is part of the name, not a tea-type label.
 {: .lang-en }
 
-## Вкус / Flavor
+<h2><span class="lang-ru">Вкус</span><span class="lang-en">Flavor</span></h2>
 
 Плотный скальный улун с минеральной основой и дымком в послевкусии.
 {: .lang-ru }
