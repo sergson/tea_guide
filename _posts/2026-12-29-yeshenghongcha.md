@@ -15,7 +15,7 @@ type_ru: "Красный чай (хунча), дикий древовидный"
 type_en: "Red tea (hongcha), wild-tree"
 variety_ru: "Дикий чайный куст (Camellia sinensis var. assamica), в том числе дикая фиолетоволистная форма"
 variety_en: "Wild tea tree (Camellia sinensis var. assamica), including wild purple-leaf form"
-rating: 5
+rating: 4.5
 rating_note_ru: "Яркий фруктово-медовый профиль с плотным телом и долгим сладким послевкусием; не горчит при аккуратном заваривании."
 rating_note_en: "Vibrant fruity-honey profile with a dense body and long sweet finish; does not turn bitter with careful brewing."
 image: /assets/images/yeshenghongcha.jpg
@@ -64,5 +64,5 @@ Vibrant fruity-honey profile: lychee, honey, woody notes, a light cocoa hint; th
 Заваривать в гайвани: 3–5 г на 130–160 мл, вода 85 °C, первый пролив 5–10 секунд после промывки, далее постепенно увеличивать выдержку. Выдерживает 6–8 проливов. Западный способ: 3–4 г на 350 мл, 85 °C, настаивать 3–4 минуты. Чай хорошо раскрывается при температуре чуть ниже кипения.
 {: .lang-ru }
 
-Brew in a gaiwan: 3-5 g per 130–160 ml, water at 85 °C, first infusion 5–10 seconds after a rinse, then gradually increase the steeping time. It withstands 6–8 infusions. Western style: 3–4 g per 350 ml, 850 °C, steep for 3–4 minutes. The tea opens up best at a temperature slightly below boiling.
+Brew in a gaiwan: 3–5 g per 130–160 ml, water at 85 °C, first infusion 5–10 seconds after a rinse, then gradually increase the steeping time. It withstands 6–8 infusions. Western style: 3–4 g per 350 ml, 85 °C, steep for 3–4 minutes. The tea opens up best at a temperature slightly below boiling.
 {: .lang-en }

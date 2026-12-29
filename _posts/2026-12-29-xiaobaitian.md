@@ -61,8 +61,8 @@ White tea. The raw material is the Yunnan large-leaf cultivar (Da Ye Zhong), oft
 Soft, sweet white tea with honey-floral notes and a light freshness. No bitterness or astringency; the finish is long and sweet.
 {: .lang-en }
 
-Заваривать в гайвани или чайнике: вода около 80-90 °C, 4-5 г на 150 мл, первый пролив 20 секунд, далее увеличивать на 10 секунд[reference:3]. Выдерживает 6–8 проливов. Западный способ: 3 г на 350 мл, 100 °C, настаивать 2–3 минуты[reference:4]. Чай прощает ошибки: даже при длительной выдержке редко горчит.
+Заваривать в гайвани или чайнике: вода около 80–90 °C, 4–5 г на 150 мл, первый пролив 20 секунд, далее увеличивать на 10 секунд. Выдерживает 6–8 проливов. Западный способ: 3 г на 350 мл, 100 °C, настаивать 2–3 минуты. Чай прощает ошибки: даже при длительной выдержке редко горчит.
 {: .lang-ru }
 
-Brew in a gaiwan or teapot: water around 80-90 °C, 4-5 g per 150 ml, first infusion 20 seconds, then add 10 seconds per infusion[reference:5]. It withstands 6–8 infusions. Western style: 3 g per 350 ml, 100 °C, steep for 2–3 minutes[reference:6]. The tea is forgiving: even with a long steep it rarely turns bitter.
+Brew in a gaiwan or teapot: water around 80–90 °C, 4–5 g per 150 ml, first infusion 20 seconds, then add 10 seconds per infusion. It withstands 6–8 infusions. Western style: 3 g per 350 ml, 100 °C, steep for 2–3 minutes. The tea is forgiving: even with a long steep it rarely turns bitter.
 {: .lang-en }
