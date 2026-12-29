@@ -13,9 +13,11 @@ permalink: /tags/
 </h1>
 
 {% for tag in site.tags %}
-  <h2 id="{{ tag[0] }}">
-    <span class="lang-ru">{{ site.data.tags[tag[1]].ru | default: tag[0] }}</span>
-    <span class="lang-en">{{ site.data.tags[tag[2]].en | default: tag[0] }}</span>
+  {% assign slug = tag[0] %}
+  {% assign info = site.data.tags[slug] %}
+  <h2 id="{{ slug }}">
+    <span class="lang-ru">{{ info.ru | default: slug }}</span>
+    <span class="lang-en">{{ info.en | default: slug }}</span>
   </h2>
   <ul>
     {% for post in tag[1] %}
