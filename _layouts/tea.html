@@ -25,19 +25,23 @@ layout: default
   </p>
   {% endif %}
 
+  {% if page.origin_ru or page.origin_en %}
   <p>
     <strong class="lang-ru">Происхождение:</strong>
     <strong class="lang-en">Origin:</strong>
     <span class="lang-ru">{{ page.origin_ru }}</span>
     <span class="lang-en">{{ page.origin_en }}</span>
   </p>
+  {% endif %}
 
+  {% if page.variety_ru or page.variety_en %}
   <p>
     <strong class="lang-ru">Сорт (культивар):</strong>
     <strong class="lang-en">Cultivar:</strong>
     <span class="lang-ru">{{ page.variety_ru }}</span>
     <span class="lang-en">{{ page.variety_en }}</span>
   </p>
+  {% endif %}
 
   {% if page.type_ru or page.type_en %}
   <p>
@@ -66,7 +70,7 @@ layout: default
     <strong class="lang-en">Rating:</strong>
     <span class="rating">
       {% for i in (1..5) %}
-        {% if i <= full %}★{% elsif i == next and frac >= 0.5 %}⯨{% else %}☆{% endif %}
+        {% if i <= full %}★{% elsif i == next and frac >= 0.5 %}½★{% else %}☆{% endif %}
       {% endfor %}
     </span>
     <span>({{ page.rating }}/5)</span>
