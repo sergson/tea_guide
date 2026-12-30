@@ -74,6 +74,7 @@ Each tea entry is a Markdown file with front matter. Typical fields include:
 - `rating_note_ru`, `rating_note_en`
 - `image`
 
+
 The body can contain bilingual sections using the existing language classes, for example a heading with a Russian span and an English span, followed by separate Russian and English paragraphs marked with the `lang-ru` and `lang-en` classes.
 
 ## Notes
