@@ -121,3 +121,33 @@ orchid:
 woody:
   ru: древесный
   en: woody
+puer:
+  ru: пуэр
+  en: pu-erh
+raw:
+  ru: сырой (шэн)
+  en: raw (sheng)
+sheng:
+  ru: шэн (生茶)
+  en: sheng (raw)
+banzhang:
+  ru: Баньчжан
+  en: Banzhang
+menghai:
+  ru: Мэнхай
+  en: Menghai
+brown-mountain:
+  ru: Броун-Маунтин (布朗山)
+  en: Brown Mountain (Bulangshan)
+floral-honey:
+  ru: цветочно-медовый
+  en: floral-honey
+bitter:
+  ru: горький
+  en: bitter
+huigan:
+  ru: хуэйгань (возвращение сладости)
+  en: huigan (returning sweetness)
+aging:
+  ru: выдержка
+  en: aging
